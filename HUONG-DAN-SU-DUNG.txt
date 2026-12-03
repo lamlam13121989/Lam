@@ -1,0 +1,149 @@
+==========================================================
+   TIKTOK AI VIDEO – HƯỚNG DẪN SỬ DỤNG (ĐỌC 3 PHÚT LÀ XONG)
+==========================================================
+
+Ứng dụng này giúp bạn: tải 1 tấm ảnh lên → AI tự nghĩ ý tưởng →
+tự viết lời thoại → tự đọc giọng → tự làm video dọc 9:16 → bạn chỉ
+việc tải về và đăng TikTok.
+
+
+----------------------------------------------------------
+PHẦN 1. MỞ ỨNG DỤNG (CHỈ CẦN BẤM ĐÚP CHUỘT)
+----------------------------------------------------------
+
+Trước tiên: giải nén file .zip vừa tải về (bấm chuột phải → "Extract All"
+hoặc "Giải nén"). Đừng chạy thẳng trong file .zip.
+
+▶ MÁY WINDOWS
+  1. Mở thư mục vừa giải nén.
+  2. Bấm đúp vào file  start.bat
+  3. Nếu Windows hiện khung xanh "Windows protected your PC":
+     bấm "More info" (Thông tin thêm) → bấm "Run anyway" (Vẫn chạy).
+  4. Lần đầu tiên máy sẽ tự cài mọi thứ (mất 1–3 phút).
+     Nếu máy chưa có Node.js, nó sẽ tự cài; cài xong bạn ĐÓNG cửa sổ
+     rồi BẤM ĐÚP lại start.bat một lần nữa.
+  5. Trình duyệt sẽ tự mở trang web. Xong!
+
+▶ MÁY MAC
+  1. Mở thư mục vừa giải nén.
+  2. Bấm CHUỘT PHẢI vào file  start.command  → chọn "Open" (Mở)
+     → bấm "Open" lần nữa. (Chỉ lần đầu mới phải làm vậy, các lần sau
+     bấm đúp bình thường.)
+  3. Nếu máy báo "không có quyền chạy": mở ứng dụng Terminal, gõ chữ
+     bash  rồi dấu cách, kéo file start.command thả vào cửa sổ Terminal,
+     bấm Enter.
+  4. Nếu máy chưa có Node.js, trình duyệt sẽ mở trang tải. Tải bản "LTS",
+     mở file .pkg, bấm Tiếp tục đến khi xong, rồi bấm đúp lại start.command.
+  5. Trình duyệt sẽ tự mở trang web. Xong!
+
+⚠️ LƯU Ý QUAN TRỌNG
+  - Có một cửa sổ màu đen hiện chữ chạy liên tục: ĐỪNG ĐÓNG nó khi
+    đang dùng web. Dùng xong mới đóng.
+  - Nếu trình duyệt không tự mở, bạn tự mở Chrome và gõ:
+        localhost:3000
+  - Nên dùng trình duyệt Google Chrome hoặc Microsoft Edge.
+  - Cần có mạng Internet.
+
+
+----------------------------------------------------------
+PHẦN 2. NHẬP "CHÌA KHÓA" (API KEY) – CHỈ LÀM 1 LẦN
+----------------------------------------------------------
+
+API Key giống như "chìa khóa" để ứng dụng được dùng trí tuệ nhân tạo.
+Bấm nút "🔑 Nhập API Key" ở góc trên bên phải màn hình.
+
+▶ Key OpenAI (BẮT BUỘC) – dùng để nghĩ ý tưởng, viết kịch bản, đọc giọng
+  1. Vào trang: platform.openai.com/api-keys
+  2. Đăng nhập (có thể dùng tài khoản Google).
+  3. Bấm "Create new secret key" → bấm "Create" → bấm "Copy".
+  4. Dán vào ô "Key OpenAI" trong ứng dụng.
+  5. Vào platform.openai.com/settings/organization/billing để nạp tiền
+     (tối thiểu 5 USD, dùng thẻ Visa/Mastercard). Mỗi video chỉ tốn
+     khoảng vài trăm đến vài nghìn đồng.
+
+▶ Key Google Veo (KHÔNG BẮT BUỘC) – để ảnh "cử động" như video thật
+  1. Vào trang: aistudio.google.com/apikey  (đăng nhập Gmail)
+  2. Bấm "Create API key" → bấm "Copy" → dán vào ô "Key Google Veo".
+  3. Google yêu cầu tài khoản đã bật thanh toán mới tạo được video.
+     Chi phí Veo cao hơn nhiều so với OpenAI, bạn xem bảng giá trên
+     trang Google trước khi dùng.
+  👉 Không có key này cũng không sao: ứng dụng tự làm hiệu ứng
+     phóng to / lia máy mượt mà từ ảnh của bạn, vẫn ra video đầy đủ.
+
+Bấm "💾 Lưu lại". Lần sau mở lên không cần nhập lại.
+
+
+----------------------------------------------------------
+PHẦN 3. LÀM VIDEO (4 BƯỚC TRÊN MÀN HÌNH)
+----------------------------------------------------------
+
+BƯỚC 1 – Tải ảnh lên
+  - Bấm vào ô lớn để chọn ảnh (hoặc kéo ảnh thả vào).
+  - Chọn mục tiêu: "Bán hàng Affiliate" hoặc "Chia sẻ đời sống".
+  - Chọn giọng đọc: Nữ/Nam, miền Nam/miền Bắc.
+  - Ghi chú: có thể bỏ trống. Nếu muốn, ghi giá, ưu đãi, điểm nổi bật.
+  - AI sẽ tự nhìn ảnh và đưa ra 3 ý tưởng. Bấm chọn 1 cái bạn thích.
+    (Không thích cả 3? Bấm "🔄 AI Nghĩ Lại Ý Tưởng Khác".)
+  ⚠️ Nên chọn MỤC TIÊU và GIỌNG ĐỌC trước khi bấm chọn ý tưởng,
+     vì AI viết lời theo đúng giọng vùng miền bạn chọn.
+
+BƯỚC 2 – Kịch bản
+  - AI tự viết lời thoại 30–40 giây. Bạn có thể sửa chữ trực tiếp.
+  - Muốn thay ý tưởng khác: kéo lên Bước 1 bấm ý tưởng khác.
+
+BƯỚC 3 – Bấm "🚀 Tự Động Tạo Video Hoàn Chỉnh"
+  - Chờ thanh tiến trình chạy hết 3 bước.
+  - Nếu dùng Google Veo: thường mất 1–4 phút.
+  - Không dùng Veo: khoảng 1–3 phút tùy máy mạnh hay yếu.
+  - Lần đầu tiên sẽ lâu hơn một chút vì phải tải bộ ghép video.
+  - Trong lúc chờ: ĐỪNG đóng tab, đừng tắt máy.
+
+BƯỚC 4 – Tải về
+  - Bấm "⬇️ Tải Video Về Đăng TikTok (.mp4)".
+  - Bấm "📋 Copy Caption & Hashtag", rồi dán vào ô mô tả khi đăng TikTok.
+  - Muốn làm video tiếp: bấm "➕ Làm Video Mới".
+
+
+----------------------------------------------------------
+PHẦN 4. GẶP TRỤC TRẶC THÌ LÀM GÌ?
+----------------------------------------------------------
+
+❓ Báo "API Key OpenAI không đúng"
+   → Bấm 🔑 Nhập API Key, copy lại key (bắt đầu bằng sk-) và lưu.
+
+❓ Báo "hết tiền" hoặc "bị giới hạn"
+   → Vào trang Billing của OpenAI nạp thêm tiền, chờ vài phút rồi thử lại.
+
+❓ Ảnh chụp từ iPhone không tải lên được
+   → Ảnh iPhone đôi khi là dạng HEIC. Hãy gửi ảnh qua Zalo/Messenger
+     cho chính mình rồi tải về (sẽ thành JPG), hoặc chụp màn hình ảnh đó.
+
+❓ Có báo vàng "Google Veo chưa tạo được..."
+   → Không sao cả, ứng dụng đã tự chuyển sang hiệu ứng ảnh và vẫn
+     ra video. Thường do tài khoản Google chưa bật thanh toán, hoặc
+     ảnh có người/khuôn mặt bị Google chặn.
+
+❓ Cửa sổ đen báo "port 3000 is in use"
+   → Ứng dụng đang mở sẵn ở một cửa sổ khác. Đóng hết các cửa sổ đen
+     rồi bấm đúp start lại. Hoặc khởi động lại máy.
+
+❓ Giọng đọc chưa đúng chất vùng miền 100%
+   → AI đọc giọng vùng miền ở mức "khá", chưa hoàn hảo. Bạn có thể bấm
+     "🔁 Tạo Lại Video" để AI đọc lại lần khác.
+
+❓ Máy chạy chậm / nóng khi ghép video
+   → Bình thường. Việc ghép video diễn ra ngay trên máy bạn. Đóng bớt
+     các ứng dụng khác cho nhanh hơn.
+
+
+----------------------------------------------------------
+PHẦN 5. GHI CHÚ
+----------------------------------------------------------
+- Clip từ Google Veo chỉ dài khoảng 8 giây, ứng dụng tự lặp lại cho
+  khớp với độ dài giọng đọc.
+- Nếu bạn tải lên VIDEO thay vì ảnh, ứng dụng dùng chính video đó
+  (tự cắt về khung dọc, tự lặp nếu ngắn hơn giọng đọc).
+- Key của bạn chỉ lưu trên trình duyệt của chính máy bạn.
+- Hãy xem lại nội dung trước khi đăng: không nói sai công dụng sản
+  phẩm, và tuân thủ quy định của TikTok về nội dung tạo bằng AI
+  (nên bật nhãn "Nội dung do AI tạo" khi đăng).

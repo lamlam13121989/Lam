@@ -1,0 +1,72 @@
+==========================================================
+  ĐƯA ỨNG DỤNG LÊN MẠNG – MỞ BẰNG TRÌNH DUYỆT, KHÔNG CẦN CÀI ĐẶT
+==========================================================
+
+Sau khi làm xong các bước dưới đây, bạn sẽ có một đường link riêng,
+ví dụ:  https://tiktok-ai-video-cua-ban.vercel.app
+Mở link đó trên máy tính hay điện thoại đều dùng được ngay, không
+cần bấm start.bat, không cần cài gì.
+
+Chi phí: MIỄN PHÍ (dùng gói Hobby của Vercel và tài khoản GitHub miễn phí).
+Thời gian: khoảng 10–15 phút, chỉ làm 1 lần.
+
+
+----------------------------------------------------------
+BƯỚC 1. TẠO TÀI KHOẢN GITHUB (nơi cất mã nguồn)
+----------------------------------------------------------
+  1. Vào  github.com  → bấm "Sign up" → đăng ký bằng email.
+  2. Đăng nhập xong, bấm dấu "+" ở góc trên bên phải → "New repository".
+  3. Ô "Repository name" gõ:  tiktok-ai-video
+  4. Chọn "Private" (để không ai khác xem được mã nguồn).
+  5. Bấm nút xanh "Create repository".
+
+
+----------------------------------------------------------
+BƯỚC 2. TẢI MÃ NGUỒN LÊN GITHUB (kéo thả)
+----------------------------------------------------------
+  1. Ở trang vừa tạo, bấm dòng chữ "uploading an existing file".
+  2. Mở thư mục tiktok-ai-video trên máy (đã giải nén).
+  3. Chọn TẤT CẢ file và thư mục BÊN TRONG nó
+     (bấm Ctrl+A trên Windows, Cmd+A trên Mac)
+     rồi kéo thả vào khung trên trang GitHub.
+     ⚠️ Nếu có thư mục "node_modules" hoặc ".next" thì ĐỪNG kéo
+        2 thư mục đó (chúng rất nặng và không cần thiết).
+  4. Chờ tải lên xong → bấm nút xanh "Commit changes" ở dưới cùng.
+
+
+----------------------------------------------------------
+BƯỚC 3. ĐƯA LÊN MẠNG BẰNG VERCEL
+----------------------------------------------------------
+  1. Vào  vercel.com  → bấm "Sign Up" → chọn gói "Hobby"
+     → chọn "Continue with GitHub" và cho phép kết nối.
+  2. Bấm "Add New..." → "Project".
+  3. Thấy dòng "tiktok-ai-video" → bấm "Import".
+     (Nếu không thấy: bấm "Adjust GitHub App Permissions" và cho phép
+      Vercel xem kho tiktok-ai-video.)
+  4. Không cần chỉnh gì cả → bấm nút "Deploy".
+  5. Chờ 1–3 phút đến khi hiện pháo hoa 🎉 → bấm "Continue to Dashboard".
+  6. Phía trên có đường link dạng  ....vercel.app  → đó là web của bạn!
+     Lưu link này vào dấu trang (bookmark) hoặc màn hình chính điện thoại.
+
+
+----------------------------------------------------------
+BƯỚC 4. DÙNG THỬ
+----------------------------------------------------------
+  1. Mở link vercel.app vừa có.
+  2. Bấm "🔑 Nhập API Key", dán key OpenAI (và Google Veo nếu có).
+     Key chỉ lưu trên trình duyệt của từng máy, nên mỗi máy/điện thoại
+     mới cần nhập lại 1 lần.
+  3. Làm video như bình thường theo file HUONG-DAN-SU-DUNG.txt
+
+
+----------------------------------------------------------
+LƯU Ý
+----------------------------------------------------------
+- Nếu bạn gửi link cho người khác: họ phải nhập key của CHÍNH HỌ,
+  không dùng được key của bạn. Bạn yên tâm không bị người khác tiêu tiền.
+- Ghép video vẫn diễn ra trên máy người dùng, nên trên điện thoại cũ
+  có thể chậm. Máy tính dùng Chrome/Edge là nhanh và ổn định nhất.
+- Khi bước "Deploy" ở Vercel báo lỗi màu đỏ: bấm vào lỗi, copy toàn bộ
+  chữ trong đó gửi cho Claude để được sửa.
+- Muốn cập nhật bản mới: lên GitHub tải đè file mới (bước 2),
+  Vercel sẽ tự cập nhật web sau 1–2 phút.
